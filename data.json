@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "updated": "2026-12-05",
   "sources": {
     "aa": {
       "label": "Artificial Analysis",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "status": "ok",
       "url": "https://artificialanalysis.ai/leaderboards/models"
     },
@@ -29,7 +29,7 @@
     },
     "opencode": {
       "label": "OpenCode Go",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "status": "ok",
       "url": "https://opencode.ai/v2/docs/console/go"
     },
