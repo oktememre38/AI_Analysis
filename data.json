@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked": "2026-12-11",
-  "updated": "2026-12-11",
+  "checked": "2026-12-12",
+  "updated": "2026-12-12",
   "sources": {
     "aa": {
       "label": "Artificial Analysis",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "status": "ok",
       "url": "https://artificialanalysis.ai/leaderboards/models"
     },
@@ -29,7 +29,7 @@
     },
     "opencode": {
       "label": "OpenCode Go",
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "status": "ok",
       "url": "https://opencode.ai/v2/docs/console/go"
     },
@@ -41,7 +41,7 @@
     }
   },
   "accessNotes": "ChatGPT Plus'ta GPT-6 Astra ve GPT-6.1 modelleri yalnızca ChatGPT Work ve Codex'te; Chat'te GPT-6 Pro yalnızca Pro planında. Claude Fable 5.2 Pro'da ek kullanım kredisiyle, Max'ta haftalık limitin yarısına kadar dahil. Gemini 4 Carbon henüz hiçbir tüketici aboneliğinde yok. Gemini 4 Hydrogen ücretsiz Gemini uygulamasında yalnızca otomatik model seçimiyle geliyor. Kesikli çerçeveli etiketler doğrulanamamış ya da kısıtlı erişimi gösterir; plan sayfalarından kontrol et. GPT-6.2 Astra ve GPT-6.2 Sol için resmi plan sayfası okunamadı; erişimleri doğrulanana kadar boş bırakıldı.",
-  "caveats": "LMArena (Cloudflare engeli nedeniyle okunamadı, eski değerler) listesinin ilk 153 sırası alınabildi. GPT-6.1 Terra, Kimi K3.1 Pro ve MiniMax M3.1 Flash bu kısımda yok. LMArena'daki DeepSeek V4.1 Flash, AA'dakinden eski bir sürüm (0910). Her kaynağın kendi eğilimi var: LMArena üsluba, Vals finans işlerine, LiveBench uzun ajan görevlerine ağırlık veriyor. LMArena'da Claude Fable 5.2 henüz yok. AA artık GPT-6 Astra ve GPT-6.1 Sol modellerini listelemiyor (yerlerini GPT-6.2 sürümleri aldı); bu iki modelin AA değerleri eski kalmıştır.",
+  "caveats": "LMArena (Cloudflare engeli nedeniyle okunamadı, eski değerler) listesinin ilk 153 sırası alınabildi. GPT-6.3 Astra, GPT-6.1 Terra, Kimi K3.1 Pro ve MiniMax M3.1 Flash bu kısımda yok. LMArena'daki DeepSeek V4.1 Flash, AA'dakinden eski bir sürüm (0910). Her kaynağın kendi eğilimi var: LMArena üsluba, Vals finans işlerine, LiveBench uzun ajan görevlerine ağırlık veriyor. LMArena'da Claude Fable 5.2 henüz yok. AA artık GPT-6 Astra ve GPT-6.1 Sol modellerini listelemiyor (yerlerini GPT-6.2 sürümleri aldı); bu iki modelin AA değerleri eski kalmıştır.",
   "families": [
     {
       "name": "Claude Opus 5.5",
@@ -142,7 +142,7 @@
           "max",
           65,
           26.54,
-          41.8
+          42.1
         ],
         [
           "xhigh",
@@ -188,8 +188,8 @@
         [
           "max",
           37,
-          0.41,
-          14.7
+          1.87,
+          14.6
         ],
         [
           "xhigh",
@@ -318,7 +318,7 @@
           "max",
           51,
           0.96,
-          17.0
+          16.3
         ],
         [
           "xhigh",
@@ -370,8 +370,8 @@
         [
           "max",
           28,
-          0.15,
-          8.3
+          0.2,
+          8.5
         ],
         [
           "xhigh",
@@ -414,7 +414,7 @@
           "high",
           60,
           7.76,
-          25.8
+          25.4
         ],
         [
           "medium",
@@ -449,7 +449,7 @@
           "high",
           51,
           7.06,
-          33.1
+          32.9
         ],
         [
           "medium",
@@ -509,7 +509,7 @@
           "max",
           32,
           0.6,
-          10.9
+          11.1
         ],
         [
           "high",
@@ -540,7 +540,7 @@
           "max",
           23,
           1.77,
-          16.5
+          18.2
         ],
         [
           "high",
@@ -571,7 +571,7 @@
           "",
           47,
           3.68,
-          37.4
+          39.9
         ]
       ]
     },
@@ -589,8 +589,8 @@
         [
           "xhigh",
           35,
-          7.77,
-          18.6
+          12.43,
+          17.5
         ],
         [
           "high",
@@ -665,7 +665,7 @@
           "",
           30,
           0.26,
-          42.1
+          45.2
         ]
       ]
     },
@@ -684,7 +684,7 @@
           "",
           29,
           0.49,
-          17.8
+          18.9
         ]
       ]
     },
@@ -722,7 +722,7 @@
           "max",
           28,
           0.58,
-          39.1
+          38.0
         ]
       ]
     },
@@ -741,7 +741,7 @@
           "",
           27,
           0.13,
-          65.1
+          61.3
         ]
       ]
     },
@@ -799,7 +799,7 @@
           "xhigh",
           54,
           3.16,
-          13.9
+          13.7
         ],
         [
           "high",
@@ -836,7 +836,7 @@
           "",
           35,
           1.03,
-          13.1
+          13.6
         ]
       ]
     },
@@ -899,7 +899,7 @@
           "",
           43,
           3.27,
-          18.9
+          19.0
         ]
       ]
     },
@@ -913,6 +913,19 @@
           12,
           0.69,
           1.5
+        ]
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra",
+      "maker": "openai",
+      "access": [],
+      "v": [
+        [
+          "max",
+          64,
+          6.13,
+          11.7
         ]
       ]
     },
@@ -962,7 +975,7 @@
           "max",
           57,
           1.01,
-          12.6
+          12.4
         ],
         [
           "xhigh",
@@ -999,7 +1012,7 @@
           "xhigh",
           62,
           6.44,
-          22.6
+          21.0
         ],
         [
           "high",
@@ -1080,7 +1093,7 @@
           "",
           40,
           1.48,
-          7.1
+          6.9
         ]
       ]
     },
@@ -1093,7 +1106,7 @@
           "",
           24,
           0.0562,
-          4.8
+          4.9
         ]
       ]
     },
@@ -1106,7 +1119,7 @@
           "max",
           47,
           1.74,
-          24.7
+          31.8
         ]
       ]
     },
@@ -1119,7 +1132,7 @@
           "max",
           42,
           5.08,
-          14.5
+          14.0
         ],
         [
           "high",
@@ -1151,7 +1164,7 @@
           "max",
           41,
           0.0773,
-          5.7
+          6.1
         ]
       ]
     }
@@ -1520,6 +1533,16 @@
       "vals": [
         58.41,
         0.15
+      ]
+    },
+    "GPT-6.3 Astra": {
+      "lb": [
+        85.0,
+        2.757
+      ],
+      "vals": [
+        71.74,
+        19.7
       ]
     }
   }
