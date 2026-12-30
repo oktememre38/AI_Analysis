@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "checked": "2026-12-29",
-  "updated": "2026-12-29",
+  "checked": "2026-12-30",
+  "updated": "2026-12-30",
   "sources": {
     "aa": {
       "label": "Artificial Analysis",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "status": "ok",
       "url": "https://artificialanalysis.ai/leaderboards/models"
     },
@@ -29,7 +29,7 @@
     },
     "opencode": {
       "label": "OpenCode Go",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "status": "ok",
       "url": "https://opencode.ai/v2/docs/console/go"
     },
@@ -41,7 +41,7 @@
     }
   },
   "accessNotes": "ChatGPT Plus'ta GPT-6 Astra ve GPT-6.1 modelleri yalnızca ChatGPT Work ve Codex'te; Chat'te GPT-6 Pro yalnızca Pro planında. Claude Fable 5.2 Pro'da ek kullanım kredisiyle, Max'ta haftalık limitin yarısına kadar dahil. Gemini 4 Carbon henüz hiçbir tüketici aboneliğinde yok. Gemini 4 Hydrogen ücretsiz Gemini uygulamasında yalnızca otomatik model seçimiyle geliyor. Kesikli çerçeveli etiketler doğrulanamamış ya da kısıtlı erişimi gösterir; plan sayfalarından kontrol et. GPT-6.2 Astra ve GPT-6.2 Sol için resmi plan sayfası okunamadı; erişimleri doğrulanana kadar boş bırakıldı.",
-  "caveats": "LMArena (Cloudflare engeli nedeniyle okunamadı, eski değerler) listesinin ilk 153 sırası alınabildi. GPT-6.3 Astra, GPT-6.1 Terra, Kimi K3.1 Pro ve MiniMax M3.1 Flash bu kısımda yok. LMArena'daki DeepSeek V4.1 Flash, AA'dakinden eski bir sürüm (0910). Her kaynağın kendi eğilimi var: LMArena üsluba, Vals finans işlerine, LiveBench uzun ajan görevlerine ağırlık veriyor. AA artık Claude Opus 5.5, Claude Sonnet 5.5, GPT-6 Astra, GPT-6.1 Sol, GPT-6.2 Astra ve Claude Fable 5.1 gibi eski modelleri listelemiyor; bunların AA değerleri eski kalmıştır. AA'nın 'Minimal' (Gemini Helium) ve 'Persistent' (GPT-6.3 Astra) düzeyleri şemada olmadığı için eklenmedi. OpenCode Go aylık istek tahminleri okunamadığından 'go' değerleri eski kaldı; Muse Ember 1.1 artık Go'da ücretsiz değil (aylık 60 $ limit), istek sayısı okunamadığı için 'go' değeri kaldırıldı. Kimi K3.2 Flash ve SubQ Savant 1.5 Go'da var ama istek sayıları okunamadı. Claude Opus 5.6 ve Sonnet 5.6 için plan sayfaları okunamadığından erişim boş bırakıldı.",
+  "caveats": "LMArena (Cloudflare engeli nedeniyle okunamadı, eski değerler) listesinin ilk 153 sırası alınabildi. GPT-6.3 Astra, GPT-6.1 Terra, Kimi K3.1 Pro ve MiniMax M3.1 Flash bu kısımda yok. LMArena'daki DeepSeek V4.1 Flash, AA'dakinden eski bir sürüm (0910). Her kaynağın kendi eğilimi var: LMArena üsluba, Vals finans işlerine, LiveBench uzun ajan görevlerine ağırlık veriyor. GPT-6 Sol Daybreak Blue AA'da listeleniyor ama hiçbir kaynakta puanı yok; eklenmedi. AA bugün yalnızca her model için en üst düzeyi gösterdi; diğer düzeylerin değerleri önceki okumadan kaldı. AA artık Claude Opus 5.5, Claude Sonnet 5.5, GPT-6 Astra, GPT-6.1 Sol, GPT-6.2 Astra ve Claude Fable 5.1 gibi eski modelleri listelemiyor; bunların AA değerleri eski kalmıştır. AA'nın 'Minimal' (Gemini Helium) ve 'Persistent' (GPT-6.3 Astra) düzeyleri şemada olmadığı için eklenmedi. OpenCode Go aylık istek tahminleri okunamadığından 'go' değerleri eski kaldı; Muse Ember 1.1 artık Go'da ücretsiz değil (aylık 60 $ limit), istek sayısı okunamadığı için 'go' değeri kaldırıldı. Kimi K3.2 Flash ve SubQ Savant 1.5 Go'da var ama istek sayıları okunamadı. Claude Opus 5.6 ve Sonnet 5.6 için plan sayfaları okunamadığından erişim boş bırakıldı.",
   "families": [
     {
       "name": "Claude Opus 5.5",
@@ -142,7 +142,7 @@
           "max",
           62,
           32.67,
-          51.1
+          52
         ],
         [
           "xhigh",
@@ -189,7 +189,7 @@
           "max",
           34,
           2.28,
-          18.3
+          18.6
         ],
         [
           "xhigh",
@@ -318,7 +318,7 @@
           "max",
           47,
           1.08,
-          14.8
+          15
         ],
         [
           "xhigh",
@@ -371,7 +371,7 @@
           "max",
           24,
           0.274,
-          10.8
+          10.6
         ],
         [
           "xhigh",
@@ -414,7 +414,7 @@
           "high",
           55,
           8.75,
-          29.5
+          33.4
         ],
         [
           "medium",
@@ -571,7 +571,7 @@
           "max",
           43,
           4.55,
-          38
+          37.6
         ]
       ]
     },
@@ -590,7 +590,7 @@
           "xhigh",
           34,
           16.07,
-          31.4
+          30.2
         ],
         [
           "high",
@@ -665,7 +665,7 @@
           "",
           27,
           0.322,
-          30.6
+          10.9
         ]
       ]
     },
@@ -722,7 +722,7 @@
           "max",
           26,
           1.26,
-          36.1
+          36.4
         ]
       ]
     },
@@ -799,7 +799,7 @@
           "xhigh",
           51,
           3.74,
-          15.9
+          16.1
         ],
         [
           "high",
@@ -836,7 +836,7 @@
           "",
           32,
           1.19,
-          15.4
+          15.3
         ]
       ]
     },
@@ -919,7 +919,7 @@
           "max",
           61,
           8.71,
-          15.8
+          16.2
         ],
         [
           "xhigh",
@@ -993,7 +993,7 @@
           "max",
           54,
           1.14,
-          9.1
+          9.2
         ],
         [
           "xhigh",
@@ -1030,7 +1030,7 @@
           "xhigh",
           59,
           10.81,
-          23.1
+          24.1
         ],
         [
           "high",
@@ -1124,7 +1124,7 @@
           "",
           22,
           0.0675,
-          6.5
+          6.3
         ]
       ]
     },
@@ -1137,7 +1137,7 @@
           "max",
           43,
           1.8,
-          40.5
+          38.9
         ],
         [
           "low",
@@ -1156,7 +1156,7 @@
           "max",
           37,
           9.25,
-          13.3
+          13
         ],
         [
           "high",
@@ -1181,7 +1181,7 @@
           "max",
           37,
           0.0932,
-          6.5
+          6.7
         ],
         [
           "xhigh",
@@ -1206,7 +1206,7 @@
           "max",
           40,
           1.17,
-          22.6
+          22
         ],
         [
           "high",
@@ -1237,7 +1237,7 @@
           "xhigh",
           55,
           3.8,
-          12.7
+          13.2
         ],
         [
           "high",
@@ -1268,7 +1268,7 @@
           "max",
           59,
           7.96,
-          22
+          22.2
         ],
         [
           "xhigh",
@@ -1305,7 +1305,7 @@
           "max",
           65,
           11.54,
-          26.9
+          27.2
         ],
         [
           "xhigh",
@@ -1342,7 +1342,7 @@
           "",
           38,
           0.919,
-          33.1
+          32.5
         ]
       ]
     },
@@ -1355,7 +1355,7 @@
           "max",
           44,
           1.64,
-          35
+          34.9
         ],
         [
           "xhigh",
